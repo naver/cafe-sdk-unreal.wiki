@@ -2,7 +2,7 @@ This page is guide document of NAVER CAFE SDK for Unreal
 
 * [Introduction Page](http://m.cafe.naver.com/cafe/sdk)
 * [Introduction Video]()
-* [Update Notes](https://github.com/naver/cafe-sdk-cocos2dx/blob/master/CHANGELOG.md)
+* [Update Notes](https://github.com/naver/cafe-sdk-unreal/blob/master/CHANGELOG.md)
 
 ----
 ### **Unreal Guide**
