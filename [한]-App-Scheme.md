@@ -35,6 +35,12 @@ void ACafeSDKSampleProjectGameMode::OnCafeSdkClickAppSchemeBanner(const FString&
 - (BOOL)application:(UIApplication *)application openURL:(NSURL *)url sourceApplication:(NSString *)sourceApplication annotation:(id)annotation {
 ...
 //관리 메뉴에서 등록된 Scheme을 AppDelegate에서 처리합니다.
+//ex : gLinkSample://test
+    if ([[url scheme] isEqualToString:@"gLinkSample"]) {
+        if ([[url host] isEqualToString:@"test"]) {
+            //todo
+        }
+    }
 ...
 }
 ```
