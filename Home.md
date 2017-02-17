@@ -1,22 +1,5 @@
-This page is guide document of NAVER CAFE SDK for Unreal
+PLUG SDK 적용 및 API 관련 문서는 아래 링크를 참조하시기 바랍니다.<br />
 
-* [Introduction Page](http://m.cafe.naver.com/cafe/sdk)
-* [Introduction Video]()
-* [Update Notes](https://github.com/naver/cafe-sdk-unreal/blob/master/CHANGELOG.md)
-
-----
-### **Unreal Guide**
-
-### [한국어](https://github.com/naver/cafe-sdk-unreal/wiki/%5B%ED%95%9C%5D-%EB%AA%A9%EC%B0%A8)
-
-### [English]()
-
-### [中文]()
-
-### [日本語]()
-
-----
-
-### contect us.
-* NAVER CAFE : [http://cafe.naver.com/navercafesdk](http://cafe.naver.com/navercafesdk)
-* email : [dl_gamesdkpartner@navercorp.com](dl_gamesdkpartner@navercorp.com)
+- PLUG SDK 적용 가이드 - [https://github.com/naver/cafe-sdk-unreal/blob/master/README.md](https://github.com/naver/cafe-sdk-unreal/blob/master/README.md)
+ 
+- PLUG SDK 상세 가이드 - [https://www.gitbook.com/book/plug/plug-sdk-unreal](https://www.gitbook.com/book/plug/plug-sdk-unreal)
